@@ -1,0 +1,88 @@
+/* Reset & base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(249, 36, 36);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #222;
+}
+
+/* Pokémon container */
+#pokemonDetails {
+    max-width: 400px;
+    width: 90%;
+    background-color: #fff; /* fallback, will be overwritten by JS */
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+/* Pokémon image */
+#pokemonDetails img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+/* Type badges */
+.type-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    margin: 5px 3px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Stats and Abilities */
+.stat {
+    text-align: left;
+    margin: 5px 0;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background-color: rgba(255,255,255,0.7);
+    font-size: 0.95rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Section headings */
+h3 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+    text-decoration: underline;
+    color: #222;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    #pokemonDetails img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .type-badge {
+        padding: 4px 8px;
+        font-size: 0.8rem;
+    }
+}
